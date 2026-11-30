@@ -8,10 +8,10 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | --- | --- |
 | Package | `praxo-core-cpp` |
 | Registry | [xmake](https://packages.xmake.io/packages/praxo-core-cpp) |
-| Build | CMake source build (see README) |
+| Install | `xrepo install praxo-core-cpp` |
 | Source version | `0.12.0` |
-| Published version | not published |
-| Publication status | source-only |
+| Published version | `0.9.0` |
+| Publication status | published on xmake 0.9.0; source tag cpp/v0.12.0; vcpkg and Conan submissions open |
 | Canonical source tag | [`cpp/v0.12.0`](https://github.com/axisvela/praxo-core/tree/cpp/v0.12.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.2.0` |
@@ -31,7 +31,11 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 
 ## Quick start
 
-No published package is available. Follow the source build instructions in [`language/cpp/README.md`](language/cpp/README.md).
+Install the published package:
+
+```text
+xrepo install praxo-core-cpp
+```
 
 ```cpp
 #include "praxo/agent.hpp"
