@@ -75,7 +75,7 @@ Runnable examples live under [`language/cpp/examples`](language/cpp/examples).
 | [event-sink](language/cpp/examples/event-sink) | This example uses the C++ Core sink composition to fan out lifecycle and tool events and filter the tool-only stream. |
 | [hitl](language/cpp/examples/hitl) | This example demonstrates a write tool that requires human approval: |
 | [identity-policy](language/cpp/examples/identity-policy) | This example binds a trusted principal to C++ Core policy decisions and rejects missing, inactive, role-mismatched, and tenant-mismatched actions. |
-| [kelivela](language/cpp/examples/kelivela) | The C++ Core exposes `praxo::KelivelaConfig`, `praxo::KelivelaSession`, `praxo::kelivela_open`, `praxo::kelivela_attach`, and the five `fs.*` tools in `language/cpp/include/praxo/kelivela.hpp`. |
+| [kelivela](language/cpp/examples/kelivela) | Standalone C++ example: `main.cpp` uses `praxo::KelivelaConfig`, `praxo::kelivela_open`, and the five `fs.*` tools with an in-process transport. |
 | [live-model](language/cpp/examples/live-model) | This example connects the C++ Core to an OpenAI-compatible endpoint through the existing `OpenAICompatible` adapter and registers one low-risk `get_time(zone)` tool. The model may only call `get_time`; every other tool call is denied by policy. |
 | [mcp](language/cpp/examples/mcp) | This example uses a caller-owned in-process transport with the C++ MCP client. It covers initialize, `tools/list`, and `tools/call` without a server process. |
 | [provider-fallback](language/cpp/examples/provider-fallback) | This example calls a fallback only after the primary fails and preserves the primary error when both fail. |
