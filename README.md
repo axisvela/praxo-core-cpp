@@ -53,7 +53,7 @@ See the [full C++ README](language/cpp/README.md) for complete installation, bui
 | Gemini model | native (transport seam) | `Gemini`; caller supplies HTTP and streaming transports; Gemini SSE reassembly |
 | MCP client | native (transport seam) | `McpClient`; caller supplies `McpTransport` |
 | Harmovela sink | native (transport seam) | `HarmovelaSink`; caller supplies HTTP transport |
-| OpenTelemetry sink | native (transport seam) | `OtelSink`; caller supplies `OtelTransport` |
+| OpenTelemetry sink | native (transport seam) | `OtelSink` and `OtelMetrics`; caller supplies `OtelTransport` |
 | Subagent delegation | native (synchronous seam) | `subagent_run`; no asynchronous manager |
 | Retriever | native | `Document`, `Retriever`, `retrieve` |
 
